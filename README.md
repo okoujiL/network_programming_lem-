@@ -6,11 +6,11 @@
 <img width="541" height="178" alt="изображение" src="https://github.com/user-attachments/assets/32375d5c-59bb-4288-8125-96959a752e3c" />
 <img width="1094" height="216" alt="изображение" src="https://github.com/user-attachments/assets/b9a49e11-1b01-470f-b9ce-dfdc51708b16" />
 
-# DZ_13.11
+# DZ_13.11№1
 <img width="728" height="383" alt="изображение" src="https://github.com/user-attachments/assets/947e51e3-e374-4f4a-87ba-bcceab749084" />
 <img width="1106" height="219" alt="изображение" src="https://github.com/user-attachments/assets/516f597b-a8f7-43ba-b62b-b303b46e03cd" />
 
-# DZ_13.11
+# DZ_13.11№2
 <img width="1099" height="371" alt="изображение" src="https://github.com/user-attachments/assets/a7313e5f-e9a4-4078-9e78-a443edbc0384" />
 <img width="1071" height="262" alt="изображение" src="https://github.com/user-attachments/assets/bd7aa781-191e-4c53-85de-8ed4e6c83800" />
 
