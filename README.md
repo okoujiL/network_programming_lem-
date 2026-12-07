@@ -23,3 +23,7 @@
 <img width="933" height="140" alt="изображение" src="https://github.com/user-attachments/assets/49b89bfe-364d-4f23-bf05-2013aa50c032" />
 <img width="933" height="140" alt="изображение" src="https://github.com/user-attachments/assets/f5b63551-d2b2-44c6-9596-08e1dc5508ac" />
 
+# DZ_17.11 
+<img width="933" height="495" alt="изображение" src="https://github.com/user-attachments/assets/bd38b59e-0bf2-44df-8808-de0d1d87f275" />
+<img width="933" height="81" alt="изображение" src="https://github.com/user-attachments/assets/32fe2ef4-f1d8-441f-b6e2-e6d0b4b2c1ed" />
+<img width="933" height="495" alt="изображение" src="https://github.com/user-attachments/assets/18a113c7-c6b0-483a-893c-3ad610de1d5d" />
