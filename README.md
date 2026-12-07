@@ -31,3 +31,7 @@
 #DZ_17.11№1
 <img width="933" height="377" alt="изображение" src="https://github.com/user-attachments/assets/b99274a5-15a7-40b2-aef4-817d89d6e12b" />
 <img width="933" height="81" alt="изображение" src="https://github.com/user-attachments/assets/ed6de93e-207c-4169-a15e-b4c2a2de210f" />
+
+#DZ_19.11
+<img width="933" height="81" alt="изображение" src="https://github.com/user-attachments/assets/731760d7-e9b3-4c16-8a5c-0bd50514e633" />
+<img width="933" height="377" alt="изображение" src="https://github.com/user-attachments/assets/ab2e611c-7d9d-45e7-a28a-04ca3f5ac9a0" />
