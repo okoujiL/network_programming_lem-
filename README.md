@@ -38,3 +38,8 @@
 # DZ_20.11
 <img width="933" height="81" alt="изображение" src="https://github.com/user-attachments/assets/0fdd2551-7526-42ed-9aeb-29433860ac3f" />
 <img width="933" height="574" alt="изображение" src="https://github.com/user-attachments/assets/64735c84-f3c1-4b9d-b7dd-148733e226bb" />
+
+# DZ_20.11№1
+<img width="933" height="81" alt="изображение" src="https://github.com/user-attachments/assets/6929b059-099f-4fb0-ac65-a743adb3eb46" />
+<img width="933" height="614" alt="изображение" src="https://github.com/user-attachments/assets/d0fc7f82-6743-4059-b23c-418c09cccbb2" />
+<img width="886" height="152" alt="изображение" src="https://github.com/user-attachments/assets/6ca86b16-f42f-4c6a-b283-15e820b6d21b" />
