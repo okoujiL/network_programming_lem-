@@ -1,7 +1,6 @@
 # network_programming_lem-
 
 # DZ_12.11
-
 <img width="730" height="211" alt="изображение" src="https://github.com/user-attachments/assets/7145ee25-5b89-4e7c-9750-40a83e77a4ef" />
 <img width="541" height="178" alt="изображение" src="https://github.com/user-attachments/assets/32375d5c-59bb-4288-8125-96959a752e3c" />
 <img width="1094" height="216" alt="изображение" src="https://github.com/user-attachments/assets/b9a49e11-1b01-470f-b9ce-dfdc51708b16" />
@@ -35,3 +34,7 @@
 # DZ_19.11
 <img width="933" height="81" alt="изображение" src="https://github.com/user-attachments/assets/731760d7-e9b3-4c16-8a5c-0bd50514e633" />
 <img width="933" height="377" alt="изображение" src="https://github.com/user-attachments/assets/ab2e611c-7d9d-45e7-a28a-04ca3f5ac9a0" />
+
+# DZ_20.11
+<img width="933" height="81" alt="изображение" src="https://github.com/user-attachments/assets/0fdd2551-7526-42ed-9aeb-29433860ac3f" />
+<img width="933" height="574" alt="изображение" src="https://github.com/user-attachments/assets/64735c84-f3c1-4b9d-b7dd-148733e226bb" />
