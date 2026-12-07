@@ -14,3 +14,7 @@
 <img width="1099" height="371" alt="изображение" src="https://github.com/user-attachments/assets/a7313e5f-e9a4-4078-9e78-a443edbc0384" />
 <img width="1071" height="262" alt="изображение" src="https://github.com/user-attachments/assets/bd7aa781-191e-4c53-85de-8ed4e6c83800" />
 
+# DZ16.11
+<img width="933" height="81" alt="изображение" src="https://github.com/user-attachments/assets/f751c619-659e-4ea1-8fc9-243b2ac6b074" />
+<img width="933" height="337" alt="изображение" src="https://github.com/user-attachments/assets/b7a18330-b97c-4313-8b81-161e853e46db" />
+
