@@ -48,3 +48,9 @@
 <img width="933" height="614" alt="изображение" src="https://github.com/user-attachments/assets/c810f480-26bc-4233-bc48-9c638d86fab1" />
 <img width="597" height="393" alt="изображение" src="https://github.com/user-attachments/assets/1f4e73be-7c9c-499e-a9bb-ddecb2072e69" />
 
+# DZ_27.11
+<img width="933" height="81" alt="изображение" src="https://github.com/user-attachments/assets/1e78d45f-b0ba-4171-842e-e29fa69ea418" />
+<img width="933" height="337" alt="изображение" src="https://github.com/user-attachments/assets/7f647538-028d-40e8-80fe-9c88790565eb" />
+<img width="933" height="357" alt="изображение" src="https://github.com/user-attachments/assets/ce84e544-9c5e-48ae-aca6-5c53e9f39b06" />
+<img width="933" height="357" alt="изображение" src="https://github.com/user-attachments/assets/8135ef0c-890a-4b0f-9e05-ef15c8fff0b6" />
+
